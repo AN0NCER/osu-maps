@@ -1,0 +1,9 @@
+.marked {
+    outline: 3px solid lime !important;
+    background: rgba(0, 255, 0, 0.15);
+}
+
+.removed {
+    outline: 3px solid red !important;
+    background: rgba(255, 0, 0, 0.15);
+}

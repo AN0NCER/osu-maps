@@ -1,0 +1,24 @@
+{
+  "name": "osu-maps",
+  "version": "1.0.0",
+  "description": "https://github.com/AN0NCER/osu-maps",
+  "main": "host.js",
+  "scripts": {
+    "test": "nodemon host.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AN0NCER/osu-maps.git"
+  },
+  "keywords": [
+    "!osu",
+    "maps",
+    "stable"
+  ],
+  "author": "Anoncer",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AN0NCER/osu-maps/issues"
+  },
+  "homepage": "https://github.com/AN0NCER/osu-maps#readme"
+}
